@@ -459,42 +459,42 @@
         <div class="debrief-num">1</div>
         <div class="debrief-body">
           <div class="debrief-q">¿Cuántas veces el caller anunció el target antes del engage? ¿Fue antes, durante o después de la pelea?</div>
-          <textarea class="debrief-answer" placeholder="Respuesta del equipo..."></textarea>
+          <textarea class="debrief-answer" id="q1" placeholder="Respuesta del equipo..."></textarea>
         </div>
       </div>
       <div class="debrief-item">
         <div class="debrief-num">2</div>
         <div class="debrief-body">
           <div class="debrief-q">¿Hubo alguna pelea que se inició sin que nadie hubiera llamado el engage? ¿Qué pasó?</div>
-          <textarea class="debrief-answer" placeholder="Respuesta del equipo..."></textarea>
+          <textarea class="debrief-answer" id="q2" placeholder="Respuesta del equipo..."></textarea>
         </div>
       </div>
       <div class="debrief-item">
         <div class="debrief-num">3</div>
         <div class="debrief-body">
           <div class="debrief-q">¿En qué momentos el equipo peleó un objetivo sin visión de los 5 rivales?</div>
-          <textarea class="debrief-answer" placeholder="Respuesta del equipo..."></textarea>
+          <textarea class="debrief-answer" id="q3" placeholder="Respuesta del equipo..."></textarea>
         </div>
       </div>
       <div class="debrief-item">
         <div class="debrief-num">4</div>
         <div class="debrief-body">
           <div class="debrief-q">¿Qué jugador comunicó más proactivamente? ¿Qué jugador comunicó menos?</div>
-          <textarea class="debrief-answer" placeholder="Respuesta del equipo..."></textarea>
+          <textarea class="debrief-answer" id="q4" placeholder="Respuesta del equipo..."></textarea>
         </div>
       </div>
       <div class="debrief-item">
         <div class="debrief-num">5</div>
         <div class="debrief-body">
           <div class="debrief-q">¿Hubo ruido innecesario — información que no era útil en ese momento?</div>
-          <textarea class="debrief-answer" placeholder="Respuesta del equipo..."></textarea>
+          <textarea class="debrief-answer" id="q5" placeholder="Respuesta del equipo..."></textarea>
         </div>
       </div>
     </div>
     <div class="mejora-box">
       <div class="reg-label">Una cosa que mejorar</div>
       <p class="body-text" style="font-size:14px;margin-bottom:12px">Por consenso del equipo: <strong>UNA sola cosa</strong>, concreta y medible, para la próxima partida.</p>
-      <textarea class="reg-textarea" placeholder="Escribid aquí la mejora acordada..."></textarea>
+      <textarea class="reg-textarea" id="mejora" placeholder="Escribid aquí la mejora acordada..."></textarea>
     </div>
   </section>
 
@@ -510,45 +510,45 @@
       <div class="reg-field highlight">
         <div class="reg-label">Caller designado</div>
         <div class="reg-sub">Nombre del jugador que tomó el rol de caller hoy</div>
-        <input class="reg-input" placeholder="Nombre...">
+        <input class="reg-input" id="reg-caller" placeholder="Nombre...">
       </div>
       <div class="reg-field">
         <div class="reg-label">¿Se siguieron las 3 frases del protocolo?</div>
         <div class="reg-sub">Sí / No / Parcialmente — explicad brevemente</div>
-        <textarea class="reg-textarea" placeholder="Respuesta..."></textarea>
+        <textarea class="reg-textarea" id="reg-protocolo" placeholder="Respuesta..."></textarea>
       </div>
       <div class="reg-field">
         <div class="reg-label">Mejor momento de comunicación</div>
         <div class="reg-sub">Describid la situación concreta en que mejor funcionó</div>
-        <textarea class="reg-textarea" placeholder="Descripción..."></textarea>
+        <textarea class="reg-textarea" id="reg-mejor" placeholder="Descripción..."></textarea>
       </div>
       <div class="reg-field">
         <div class="reg-label">Peor momento de comunicación</div>
         <div class="reg-sub">Describid la situación concreta en que peor funcionó</div>
-        <textarea class="reg-textarea" placeholder="Descripción..."></textarea>
+        <textarea class="reg-textarea" id="reg-peor" placeholder="Descripción..."></textarea>
       </div>
       <div class="reg-field">
         <div class="reg-label">Valoración del equipo — Proactividad (0–10)</div>
         <div class="reg-sub">Cada jugador da su nota y una frase breve</div>
         <div class="rating-grid">
-          <div class="rating-row"><div class="rating-name">TOP</div><input class="rating-score" type="number" min="0" max="10" placeholder="—"><input class="rating-comment" placeholder="Una frase..."></div>
-          <div class="rating-row"><div class="rating-name">Jungler</div><input class="rating-score" type="number" min="0" max="10" placeholder="—"><input class="rating-comment" placeholder="Una frase..."></div>
-          <div class="rating-row"><div class="rating-name">Mid</div><input class="rating-score" type="number" min="0" max="10" placeholder="—"><input class="rating-comment" placeholder="Una frase..."></div>
-          <div class="rating-row"><div class="rating-name">ADC</div><input class="rating-score" type="number" min="0" max="10" placeholder="—"><input class="rating-comment" placeholder="Una frase..."></div>
-          <div class="rating-row"><div class="rating-name">Support</div><input class="rating-score" type="number" min="0" max="10" placeholder="—"><input class="rating-comment" placeholder="Una frase..."></div>
+          <div class="rating-row"><div class="rating-name">TOP</div><input class="rating-score" id="r-top" type="number" min="0" max="10" placeholder="—"><input class="rating-comment" id="rt-top" placeholder="Una frase..."></div>
+          <div class="rating-row"><div class="rating-name">Jungler</div><input class="rating-score" id="r-jgl" type="number" min="0" max="10" placeholder="—"><input class="rating-comment" id="rt-jgl" placeholder="Una frase..."></div>
+          <div class="rating-row"><div class="rating-name">Mid</div><input class="rating-score" id="r-mid" type="number" min="0" max="10" placeholder="—"><input class="rating-comment" id="rt-mid" placeholder="Una frase..."></div>
+          <div class="rating-row"><div class="rating-name">ADC</div><input class="rating-score" id="r-adc" type="number" min="0" max="10" placeholder="—"><input class="rating-comment" id="rt-adc" placeholder="Una frase..."></div>
+          <div class="rating-row"><div class="rating-name">Support</div><input class="rating-score" id="r-sup" type="number" min="0" max="10" placeholder="—"><input class="rating-comment" id="rt-sup" placeholder="Una frase..."></div>
         </div>
       </div>
       <div class="reg-field">
         <div class="reg-label">Observaciones para el coach</div>
         <div class="reg-sub">Cualquier cosa que el coach debería saber sobre la sesión</div>
-        <textarea class="reg-textarea" style="min-height:100px" placeholder="Observaciones libres del facilitador..."></textarea>
+        <textarea class="reg-textarea" id="reg-obs" style="min-height:100px" placeholder="Observaciones libres del facilitador..."></textarea>
       </div>
     </div>
     <div class="cta-section">
       <h4>Sesión completada</h4>
       <p>Cuando todos los campos estén rellenos, marcad la sesión como terminada.</p>
-      <button class="btn-complete" id="btnComplete" onclick="completarSesion()">Marcar sesión como completada</button>
-      <div class="completed-banner" id="completedBanner">✓ Sesión registrada — el coach lo revisará mañana</div>
+      <button class="btn-complete" id="btnComplete" onclick="completarSesion()">Terminar sesión y descargar registro</button>
+      <div class="completed-banner" id="completedBanner">✓ Sesión registrada — enviádselo al coach</div>
     </div>
   </section>
 
@@ -573,11 +573,89 @@
     }
   }
 
+  function v(id) {
+    const el = document.getElementById(id);
+    return el ? (el.value.trim() || '—') : '—';
+  }
+
   function completarSesion() {
+    const fecha = new Date().toLocaleDateString('es-ES', { weekday:'long', year:'numeric', month:'long', day:'numeric' });
+    const lines = [
+      '════════════════════════════════════════════════',
+      '  DIAMOND COACHING GUIDE · SESIÓN 2',
+      '  Comunicación y Proactividad · League of Legends',
+      '  Fecha: ' + fecha,
+      '════════════════════════════════════════════════',
+      '',
+      '── ROLES ────────────────────────────────────────',
+      'Caller de peleas:      ' + v('callerInput'),
+      'Facilitador de sesión: ' + v('facilitadorInput'),
+      '',
+      '── PROTOCOLO DE COMUNICACIÓN ────────────────────',
+      'Frase pre-pelea:  ' + v('frase1'),
+      'Frase sin visión: ' + v('frase2'),
+      'Frase cancelar:   ' + v('frase3'),
+      '',
+      '── DEBRIEF POST-PARTIDA ─────────────────────────',
+      '',
+      '1. Anuncio de target antes del engage:',
+      v('q1'),
+      '',
+      '2. Peleas iniciadas sin engage llamado:',
+      v('q2'),
+      '',
+      '3. Objetivos peleados sin visión:',
+      v('q3'),
+      '',
+      '4. Comunicación proactiva por jugador:',
+      v('q4'),
+      '',
+      '5. Ruido innecesario:',
+      v('q5'),
+      '',
+      'Mejora acordada por el equipo:',
+      v('mejora'),
+      '',
+      '── REGISTRO PARA EL COACH ───────────────────────',
+      '',
+      'Caller designado: ' + v('reg-caller'),
+      '',
+      '¿Se siguieron las 3 frases?',
+      v('reg-protocolo'),
+      '',
+      'Mejor momento de comunicación:',
+      v('reg-mejor'),
+      '',
+      'Peor momento de comunicación:',
+      v('reg-peor'),
+      '',
+      'Valoración de proactividad (0–10):',
+      '  TOP:     ' + v('r-top') + '/10 — ' + v('rt-top'),
+      '  Jungler: ' + v('r-jgl') + '/10 — ' + v('rt-jgl'),
+      '  Mid:     ' + v('r-mid') + '/10 — ' + v('rt-mid'),
+      '  ADC:     ' + v('r-adc') + '/10 — ' + v('rt-adc'),
+      '  Support: ' + v('r-sup') + '/10 — ' + v('rt-sup'),
+      '',
+      'Observaciones para el coach:',
+      v('reg-obs'),
+      '',
+      '════════════════════════════════════════════════',
+    ];
+
+    const blob = new Blob([lines.join('\n')], { type: 'text/plain;charset=utf-8' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = 'sesion2-registro-coach.txt';
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    URL.revokeObjectURL(url);
+
     const banner = document.getElementById('completedBanner');
     banner.style.display = 'block';
     document.getElementById('btnComplete').disabled = true;
-    document.getElementById('btnComplete').textContent = 'Sesión registrada ✓';
+    document.getElementById('btnComplete').textContent = 'Registro descargado ✓';
     banner.scrollIntoView({ behavior: 'smooth', block: 'center' });
   }
 
